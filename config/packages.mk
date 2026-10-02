@@ -40,6 +40,7 @@ PRODUCT_PACKAGES += \
     Canvas \
     LMOSystemUIClock \
     MatLog \
+    GameSpace \
     YASR \
     Seedvault \
     OmniJaws \
